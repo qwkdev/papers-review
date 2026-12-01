@@ -16,6 +16,9 @@ body {
 	height: 100dvh;
 	overflow: hidden;
 }
+*::-webkit-scrollbar {
+	display: none;
+}
 *[hidden] {
 	display: none !important;
 }
@@ -201,7 +204,7 @@ body {
 			}
 		}
 
-		const target = () => window.innerHeight / 5;
+		const target = () => window.innerHeight / 7;
 		let active = true;
 		let current = -1;
 
